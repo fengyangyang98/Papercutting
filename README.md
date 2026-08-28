@@ -1,3 +1,5 @@
+
+
 # Papercutting
 
 [![asciicast](./assets/gallery.png)](https://youtu.be/QxQufi4qQm4)
@@ -44,4 +46,4 @@ After we have some interest in coding, some more in-depth theoretical knowledge 
 
 At the same time, many universities also provide good online courses, but the video and text resources of these courses are often in English. While many Chinese students have difficulty understanding English resources. I also participated in the translation of CSAPP course videos before. This project is also supported by the CSAPP course group. The videos we translated can be seen on Github and Bilibili.
 
-Finally, I plan to establish a club in our school in my senior year. I want to take everyone to \'play\' Siwft and enjoy coding together.
+Finally, I plan to establish a club in our school in my senior year. I want to take everyone to \'play\' Swift and enjoy coding together.
